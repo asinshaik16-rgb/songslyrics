@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raaga: Indian song lyrics</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg id="art" aria-hidden="true"></svg>
+<main>
+  <header>
+    <h1>Raaga</h1>
+    <p>Find a song, read it in your script, keep it offline.</p>
+  </header>
+
+  <div class="bar">
+    <input id="search" type="search" placeholder="Search by song or writer" aria-label="Search songs">
+    <select id="lang" aria-label="Lyrics language">
+      <option value="en">English (Roman)</option>
+      <option value="hi">हिन्दी</option>
+      <option value="te">తెలుగు</option>
+    </select>
+  </div>
+
+  <div class="grid">
+    <nav>
+      <button id="allBtn">All songs</button>
+      <button id="savedBtn">Bookmarks</button>
+      <ul id="list"></ul>
+    </nav>
+
+    <article>
+      <h2 id="title">Pick a song</h2>
+      <p id="by"></p>
+      <pre id="lyrics" aria-live="polite">Search above or choose from the list.</pre>
+      <div id="actions" hidden>
+        <button id="mark">Bookmark</button>
+        <button id="download">Download .txt</button>
+      </div>
+    </article>
+  </div>
+
+  <details>
+    <summary>Add a song you have the rights to use</summary>
+    <form id="addForm">
+      <input name="title" placeholder="Song title" required>
+      <input name="by" placeholder="Writer">
+      <textarea name="en" placeholder="Roman lyrics"></textarea>
+      <textarea name="hi" placeholder="Hindi script lyrics"></textarea>
+      <textarea name="te" placeholder="Telugu script lyrics"></textarea>
+      <button>Save song</button>
+    </form>
+  </details>
+</main>
+<script src="songs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+:root { --ink: #24123f; --paper: #fff8ee; --pink: #e0218a; --gold: #f2a900; --teal: #008c7e; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: var(--paper); color: var(--ink); font: 1rem/1.6 Mukta, sans-serif; }
+#art { position: fixed; inset: 0; width: 100%; height: 100%; opacity: .28; pointer-events: none; }
+main { position: relative; max-width: 920px; margin: auto; padding: 24px 16px; }
+header { text-align: center; }
+h1 { font: 4.5rem/1.1 "Yatra One", serif; margin: 0; color: var(--pink); text-shadow: 4px 4px 0 var(--gold); }
+h2 { font-family: "Yatra One", serif; margin: 0; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+input, select, textarea, button { font: inherit; color: inherit; padding: 10px 14px; border: 2px solid var(--ink); background: #fff; }
+#search { flex: 1 1 220px; border-radius: 30px; }
+button { cursor: pointer; background: var(--gold); }
+button:hover { background: var(--pink); color: #fff; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.grid { display: grid; grid-template-columns: 260px 1fr; gap: 20px; }
+nav, article, details { background: var(--paper); border: 2px solid var(--ink); padding: 16px; box-shadow: 8px 8px 0 var(--teal); }
+ul { list-style: none; padding: 0; }
+li button { width: 100%; margin-top: 8px; text-align: left; background: #fff; }
+article { border-radius: 120px 120px 0 0; padding-top: 48px; text-align: center; }
+pre { font: inherit; font-size: 1.15rem; line-height: 2; white-space: pre-wrap; }
+details { margin-top: 28px; }
+summary { cursor: pointer; }
+form { display: grid; gap: 10px; margin-top: 12px; }
+textarea { min-height: 90px; }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } h1 { font-size: 3.2rem; } article { border-radius: 60px 60px 0 0; } }
